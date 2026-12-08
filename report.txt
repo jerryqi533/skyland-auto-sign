@@ -1,0 +1,74 @@
+47789859069 schedule completed success 2026-12-07T09:25:50Z https://github.com/jerryqi533/skyland-auto-sign/actions/runs/47789859069
+47628341139 schedule completed success 2026-12-06T08:31:36Z https://github.com/jerryqi533/skyland-auto-sign/actions/runs/47628341139
+47500813678 schedule completed success 2026-12-05T08:46:31Z https://github.com/jerryqi533/skyland-auto-sign/actions/runs/47500813678
+--- logs of run 47789859069 ---
+=== lg/0_build.txt
+2026-12-07T09:26:07.5455151Z Collecting charset-normalizer==3.5.2 (from -r requirements.txt (line 5))
+2026-12-07T09:26:07.5532341Z   Downloading charset_normalizer-3.5.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+2026-12-07T09:26:07.5749721Z Collecting idna==3.20 (from -r requirements.txt (line 6))
+2026-12-07T09:26:07.5826465Z   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+2026-12-07T09:26:07.6001998Z Collecting urllib3==2.8.0 (from -r requirements.txt (line 7))
+2026-12-07T09:26:07.6075221Z   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+2026-12-07T09:26:07.6664392Z Collecting cffi==2.1.1 (from -r requirements.txt (line 8))
+2026-12-07T09:26:07.6740646Z   Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+2026-12-07T09:26:07.6869253Z Collecting pycparser==3.12 (from -r requirements.txt (line 9))
+2026-12-07T09:26:07.6946527Z   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+2026-12-07T09:26:07.7079456Z Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+2026-12-07T09:26:07.7179784Z Downloading charset_normalizer-3.5.2-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (254 kB)
+2026-12-07T09:26:07.7343280Z Downloading idna-3.20-py3-none-any.whl (69 kB)
+2026-12-07T09:26:07.7430054Z Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+2026-12-07T09:26:07.7525585Z Downloading cryptography-50.0.2-cp311-abi3-manylinux_2_34_x86_64.whl (4.8 MB)
+2026-12-07T09:26:07.7841116Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.8/4.8 MB 170.3 MB/s  0:00:00
+2026-12-07T09:26:07.7915619Z Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+2026-12-07T09:26:07.8001386Z Downloading cffi-2.1.1-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+2026-12-07T09:26:07.8089544Z Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+2026-12-07T09:26:07.9856683Z Installing collected packages: urllib3, pycparser, idna, charset-normalizer, certifi, requests, cffi, cryptography
+2026-12-07T09:26:08.3188643Z 
+2026-12-07T09:26:08.3199862Z Successfully installed certifi-2026.10.23 cffi-2.1.1 charset-normalizer-3.5.2 cryptography-50.0.2 idna-3.20 pycparser-3.12 requests-2.34.2 urllib3-2.8.0
+2026-12-07T09:26:08.3851976Z ##[group]Run python src/main.py
+2026-12-07T09:26:08.3852284Z [36;1mpython src/main.py[0m
+2026-12-07T09:26:08.3870776Z shell: /usr/bin/bash -e {0}
+2026-12-07T09:26:08.3871107Z env:
+2026-12-07T09:26:08.3871336Z   TZ: Asia/Shanghai
+2026-12-07T09:26:08.3871610Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-07T09:26:08.3872031Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+2026-12-07T09:26:08.3872448Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-07T09:26:08.3872791Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-07T09:26:08.3873122Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+2026-12-07T09:26:08.3873443Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+2026-12-07T09:26:08.3874361Z   SC3_SENDKEY: 
+2026-12-07T09:26:08.3874587Z   SC3_UID: 
+2026-12-07T09:26:08.3875482Z   EXIT_WHEN_FAIL: on
+2026-12-07T09:26:08.3875742Z   EXIT_WHEN_PUSH_FAIL: off
+2026-12-07T09:26:08.3875985Z ##[endgroup]
+2026-12-07T09:26:08.5312118Z /home/runner/work/skyland-auto-sign/skyland-auto-sign/src/SecuritySm.py:204: CryptographyDeprecationWarning: Single-key TripleDES (8-byte keys) is deprecated and support will be removed in a future release. Use 24-byte keys instead (e.g., key + key + key).
+2026-12-07T09:26:08.5313587Z   c = Cipher(TripleDES(rule['key'].encode('utf-8')), ECB())
+2026-12-07T09:26:13.9636549Z 2026-12-07 17:26:13,963 - INFO - [明日方舟]角色即可533#9969(官服)签到成功，获得了异铁组×1
+2026-12-07T09:26:14.8006602Z 2026-12-07 17:26:14,800 - INFO - [明日方舟：终末地]角色jerryqi(官服)签到成功，获得了:中级作战记录×3
+2026-12-07T09:26:14.8007432Z 2026-12-07 17:26:14,800 - INFO - 签到完成！
+2026-12-07T09:26:14.8338984Z Post job cleanup.
+2026-12-07T09:26:14.9347403Z Post job cleanup.
+2026-12-07T09:26:15.0011043Z [command]/usr/bin/git version
+2026-12-07T09:26:15.0042097Z git version 2.56.1
+2026-12-07T09:26:15.0066188Z Temporarily overriding HOME='/home/runner/work/_temp/e41c429e-c5b9-4530-ab94-9344a5e16bd1' before making global git config changes
+2026-12-07T09:26:15.0067360Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-07T09:26:15.0069317Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/skyland-auto-sign/skyland-auto-sign
+2026-12-07T09:26:15.0093203Z Removing SSH command configuration
+2026-12-07T09:26:15.0097885Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-07T09:26:15.0148843Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-07T09:26:15.0362702Z Removing HTTP extra header
+2026-12-07T09:26:15.0366117Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-07T09:26:15.0399981Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-07T09:26:15.0628084Z Removing includeIf entries pointing to credentials config files
+2026-12-07T09:26:15.0633333Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-07T09:26:15.0658088Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-07T09:26:15.0962577Z Cleaning up orphan processes
+=== lg/build/system.txt
+2026-12-07T09:25:51.6700000Z Evaluating build.if
+2026-12-07T09:25:51.6700000Z Evaluating: success()
+2026-12-07T09:25:51.6700000Z Result: true
+2026-12-07T09:25:51.6800000Z Job is waiting for a hosted runner to come online.
+2026-12-07T09:25:51.6790000Z Job is about to start running on the hosted runner: GitHub Actions 1000000123
+2026-12-07T09:25:51.6720000Z Requested labels: ubuntu-latest
+2026-12-07T09:25:51.6720000Z Job defined at: jerryqi533/skyland-auto-sign/.github/workflows/auto_sign.yaml@refs/heads/main
+2026-12-07T09:25:51.6720000Z Waiting for a runner to pick up this job...
